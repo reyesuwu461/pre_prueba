@@ -1,0 +1,11 @@
+id_pet,name,species,breed,birth_year,owner_id
+1,Bella,Dog,Labrador,2018,1
+2,Max,Cat,Siamese,2016,2
+3,Luna,Dog,Poodle,2020,3
+4,Charlie,Cat,Persian,2019,4
+5,Lucy,Dog,Bulldog,2017,5
+6,Rocky,Dog,German Shepherd,2015,6
+7,Molly,Cat,Maine Coon,2021,7
+8,Buddy,Dog,Beagle,2018,8
+9,Daisy,Cat,Bengal,2022,9
+10,Horus,Dog,Schnauzer,2022,6
